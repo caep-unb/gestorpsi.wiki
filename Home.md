@@ -1,1 +1,1 @@
-Welcome to the gestorpsi wiki!
+Welcome to the gestorpsi Wiki!
