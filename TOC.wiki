@@ -1,5 +1,5 @@
 [[TracNav]]
-
+[[GestorPsi/HistoRico]]
  * [wiki:WikiStart Início]
    * [wiki:GestorPsi/HistoRico Histórico]
    * [wiki:GestorPsi/ObjeTivos Objetivos]
