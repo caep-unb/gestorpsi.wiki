@@ -31,3 +31,27 @@
 - [x] **Fabric**
 > Ok. [Repositório](https://github.com/fabric/fabric)
 
+- [ ] **distribute**
+> Descontinuado desde 2013. Retirar/ver outra solução.
+
+- [x] **django-celery**
+> Ok. [Repositório](https://github.com/celery/django-celery)
+
+- [x] **django-extensions**
+> Ok. [Repositório](https://github.com/django-extensions/django-extensions)
+
+- [ ] **django-indexer**
+> Descontinuado. Ver outra solução.
+
+- [ ] **django-notification**
+> Descontinuado. O novo projeto aparentemente se chama [Pinax Notifications](https://github.com/pinax/pinax-notifications).
+
+- [ ] **django-paging**
+> Descontinuado desde 2013. Ver outra solução.
+
+- [ ] **django-registration**
+> [Repositório](https://github.com/macropin/django-registration). Analisar: precisa usar mesmo?
+
+- [x] **django-reversion**
+> Ok. [Repositório](https://github.com/etianen/django-reversion)
+
