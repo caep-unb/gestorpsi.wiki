@@ -93,3 +93,28 @@
 
 - [ ] **pycrypto**
 > Descontinuado (desde 2014). Ver outra solução.
+
+- [ ] **pygooglechart**
+> Descontinuado (desde 2014).
+
+- [x] **python-daemon**
+> Ok. [Repositório](https://github.com/serverdensity/python-daemon).
+
+- [x] **python-dateutil**
+> Ok. [Repositório](https://github
+.com/dateutil/dateutil)
+
+- [x] **pytz**
+> Ok. [Repositório](https://github.com/dateutil/dateutil)
+
+- [x] **raven**
+> Ok. [Repositório](https://github.com/getsentry/raven-python)
+
+- [ ] **reportlab**
+> Analisar. Ultima versão em 2015. [Repositório](https://github.com/Distrotech/reportlab)
+
+- [x] **rsa**
+> Ok. [Repositório](https://github.com/sybrenstuvel/python-rsa)
+
+- [ ] **six**
+> Analisar. Ultima versão em 2015.
