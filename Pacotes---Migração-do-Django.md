@@ -55,3 +55,11 @@
 - [x] **django-reversion**
 > Ok. [Repositório](https://github.com/etianen/django-reversion)
 
+- [ ] **django-rosetta**
+> Ok. [Repositório](https://github.com/mbi/django-rosetta)
+
+- [ ] **django-sentry**
+> Descontinuado. O nome agora é só [sentry](https://github.com/getsentry/sentry). Fazer a migração.
+
+- [x] **django-smart-selects**
+> Ok. [Repositório](https://github.com/digi604/django-smart-selects).
