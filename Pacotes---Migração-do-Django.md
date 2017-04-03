@@ -118,3 +118,12 @@
 
 - [ ] **six**
 > Analisar. Ultima versão em 2015.
+
+- [ ] **wsgiref**
+> Descontinuado (desde 2006). Remover/ver outra solução.
+
+- [ ] **unittest2**
+> Descontinuado (desde 2015). Analisar se dá pra continuar usando.
+
+- [ ] **coverage**
+> Ok. [Repositório](https://pypi.python.org/pypi/coverage)
