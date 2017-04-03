@@ -41,7 +41,7 @@
 > Ok. [Repositório](https://github.com/django-extensions/django-extensions)
 
 - [ ] **django-indexer**
-> Descontinuado. Ver outra solução.
+> Descontinuado. Ver outra solução. Dependência do sentry.
 
 - [ ] **django-notification**
 > Descontinuado. O novo projeto aparentemente se chama [Pinax Notifications](https://github.com/pinax/pinax-notifications).
