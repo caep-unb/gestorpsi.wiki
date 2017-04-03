@@ -63,3 +63,33 @@
 
 - [x] **django-smart-selects**
 > Ok. [Repositório](https://github.com/digi604/django-smart-selects).
+
+- [x] **django-swingtime**
+> Ok. [Repositório](https://github.com/dakrauth/django-swingtime).
+
+- [ ] **django-template-sugar**
+> Descontinuado. Ver outra solução.
+
+- [x] **eventlet**
+> Ok. [Repositório](https://github.com/eventlet/eventlet)
+
+- [x] **greenlet**
+> Ok. [Repositório](https://github.com/python-greenlet/greenlet)
+
+- [x] **html5lib**
+> Ok. O nome é [html5lib-python](https://github.com/html5lib/html5lib-python). Ver no pypi o nome.
+
+- [x] **kombu**
+> Ok. [Repositório](https://github.com/celery/kombu).
+
+- [ ] **lockfile**
+> Descontinuado (desde 2015). Ver outra solução.
+
+- [ ] **pisa**
+> Descontinuado (desde 2010). Ver outra solução/remover.
+
+- [x] **pyasn1**
+> Ok. [Repositório](https://github.com/etingof/pyasn1).
+
+- [ ] **pycrypto**
+> Descontinuado (desde 2014). Ver outra solução.
