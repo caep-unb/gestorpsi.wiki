@@ -55,7 +55,7 @@
 - [x] **django-reversion**
 > Ok. [Repositório](https://github.com/etianen/django-reversion)
 
-- [ ] **django-rosetta**
+- [x] **django-rosetta**
 > Ok. [Repositório](https://github.com/mbi/django-rosetta)
 
 - [ ] **django-sentry**
@@ -125,5 +125,5 @@
 - [ ] **unittest2**
 > Descontinuado (desde 2015). Analisar se dá pra continuar usando.
 
-- [ ] **coverage**
+- [x] **coverage**
 > Ok. [Repositório](https://pypi.python.org/pypi/coverage)
